@@ -2,9 +2,9 @@
 
 ## Lista de participantes
 
-Damián
-Paloma
-Jorge
+* Damián
+* Paloma
+* Jorge
 
 ## Acuerdos adoptados
 
