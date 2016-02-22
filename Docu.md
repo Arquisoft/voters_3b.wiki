@@ -1,0 +1,1 @@
+La clase ValidadorEmail comprueba que el email cumple con una expresión regular. Si no es así devuelve una excepción EmailNotFound. Estaría bien devolver algo en el cuerpo de la respuesta. 
